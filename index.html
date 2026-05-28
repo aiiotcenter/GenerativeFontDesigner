@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>AI Designer</title>
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- LEFT PANEL -->
+        <section class="left-panel">
+
+            <div class="brand">
+                <span class="brand-title">Aptiq Studio</span>
+                <span class="brand-tag">Interior Redesign</span>
+            </div>
+
+            <!-- Upload Zone -->
+            <div class="upload-zone">
+                <label class="upload-label">YOUR SPACE</label>
+                <div class="image-container">
+                    <input type="file" id="imageInput" accept="image/*">
+                    <img id="imagePreview" src="" style="display:none">
+                    <div class="upload-placeholder" id="uploadPlaceholder">
+                        <span class="upload-icon">+</span>
+                        <span class="upload-hint">click to upload</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prompt -->
+            <div class="prompt-zone">
+                <label class="upload-label">DESCRIBE THE CHANGE</label>
+                <input type="text" id="promptText" placeholder="e.g. add a modern sofa in grey...">
+            </div>
+
+            <div class="preset-zone">
+                <label class="upload-label">PRESETS</label>
+                <div class="presets">
+                    <button class="preset-btn" data-prompt="Redesign this room in a traditional Japanese style with tatami flooring, low wooden furniture, shoji screen panels, a minimalist tea-table, natural wood tones, paper lantern lighting, and a calm neutral palette of beige, soft white, and dark wood. Keep the space serene, uncluttered, and balanced.">Japanese</button>
+                    <button class="preset-btn" data-prompt="Redesign this room in a modern Scandinavian style with white walls, light oak wood flooring, cozy wool and linen textiles, simple functional furniture, a soft neutral palette of white, grey, and pale wood, abundant natural light, and minimal warm decor with a few green plants for a hygge feel.">Scandinavian</button>
+                    <button class="preset-btn" data-prompt="Redesign this room in an industrial loft style with exposed brick walls, raw concrete surfaces, black metal fixtures, reclaimed wood furniture, Edison bulb lighting, leather seating, and an earthy palette of grey, rust, and dark brown. Keep the look raw, urban, and characterful.">Industrial</button>
+                    <button class="preset-btn" data-prompt="Redesign this room in a bohemian style with layered patterned textiles, rattan and woven furniture, abundant lush plants, macrame wall hangings, warm earthy tones with rich jewel accents, vintage rugs, and eclectic relaxed decor that feels lived-in and artistic.">Bohemian</button>
+                    <button class="preset-btn" data-prompt="Minimalistic Japanese Style">Minimalist Japanese</button>
+                    <button class="preset-btn" data-prompt="Redesign this room in a glamorous Art Deco style with bold geometric patterns, rich jewel tones of emerald and navy, gold and brass metallic accents, luxurious velvet furniture, mirrored surfaces, statement lighting, and elegant symmetrical design with a sophisticated vintage 1920s feel.">Art Deco</button>
+                </div>
+            </div>
+
+
+
+            <!-- Button -->
+            <button id="generateBtn" class="loading-btn">
+                <span class="btn-text">Redesign Room</span>
+                <div class="spinner"></div>
+            </button>
+
+        </section>
+
+        <!-- RIGHT PANEL  -->
+        <section class="right-panel">
+
+            <div class="history-header">
+                <span class="brand-title" style="font-size: 1.4rem;">HISTORY</span>
+                <span class="brand-tag">click any image to restore</span>
+            </div>
+
+            <ul id="imageHistory"></ul>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
